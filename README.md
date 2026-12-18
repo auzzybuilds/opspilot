@@ -8,9 +8,8 @@ background worker triages each ticket (category, priority, suggested reply),
 SLA clocks are tracked automatically, and managers get an operations KPI
 dashboard.
 
-**Static demo (read-only):** [`demo/`](demo/) in this repo. It is set up to publish to
-GitHub Pages at https://auzzybuilds.github.io/opspilot/ once Pages is turned on
-for the repo (Settings → Pages → Source: GitHub Actions).
+**Live static demo (read-only):** <https://auzzybuilds.github.io/opspilot/> — source in
+[`demo/`](demo/), deployed by `.github/workflows/pages.yml`.
 
 ## Features
 
@@ -126,9 +125,9 @@ They reset the data, so use a test database.
 The `demo/` folder is a read-only static version of the dashboard, ticket list
 and ticket detail built from a snapshot of the seeded database
 (`demo/export-data.ts`), plus an interactive "Try AI triage" page that runs the
-same keyword rules engine in the browser. `.github/workflows/pages.yml`
-publishes it to GitHub Pages once Pages is enabled for the repository. To run it
-locally: `npx serve demo` (or `python -m http.server -d demo 8080`).
+same keyword rules engine in the browser. `.github/workflows/pages.yml` publishes
+it live at <https://auzzybuilds.github.io/opspilot/>. To run it locally:
+`npx serve demo` (or `python -m http.server -d demo 8080`).
 
 ## Documentation
 
@@ -140,3 +139,7 @@ locally: `npx serve demo` (or `python -m http.server -d demo 8080`).
 - No outbound email: replies are stored on the ticket but not sent.
 - SLA clocks run on calendar time, not business hours.
 - The static GitHub Pages demo is a read-only snapshot; it can't sign in or save changes.
+
+## License
+
+MIT © 2026 Auzzy. See [LICENSE](LICENSE).
