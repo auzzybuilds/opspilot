@@ -1,6 +1,6 @@
 # OpsPilot — AI-assisted customer support & operations platform
 
-[![CI](https://github.com/auzzybuilds/opspilot/actions/workflows/ci.yml/badge.svg)](https://github.com/auzzybuilds/opspilot/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/opspilot/actions/workflows/ci.yml/badge.svg)](https://github.com/verkstaddev/opspilot/actions/workflows/ci.yml)
 
 OpsPilot is a multi-tenant support desk for support and operations teams.
 Customer messages arrive through the app or an email/webhook endpoint, a
@@ -8,7 +8,7 @@ background worker triages each ticket (category, priority, suggested reply),
 SLA clocks are tracked automatically, and managers get an operations KPI
 dashboard.
 
-**Live static demo (read-only):** <https://auzzybuilds.github.io/opspilot/> — source in
+**Live static demo (read-only):** <https://verkstaddev.github.io/opspilot/> — source in
 [`demo/`](demo/), deployed by `.github/workflows/pages.yml`.
 
 ## Features
@@ -126,7 +126,7 @@ The `demo/` folder is a read-only static version of the dashboard, ticket list
 and ticket detail built from a snapshot of the seeded database
 (`demo/export-data.ts`), plus an interactive "Try AI triage" page that runs the
 same keyword rules engine in the browser. `.github/workflows/pages.yml` publishes
-it live at <https://auzzybuilds.github.io/opspilot/>. To run it locally:
+it live at <https://verkstaddev.github.io/opspilot/>. To run it locally:
 `npx serve demo` (or `python -m http.server -d demo 8080`).
 
 ## Documentation
